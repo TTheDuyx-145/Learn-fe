@@ -1,0 +1,56 @@
+$color-category: orange;
+
+.category {
+    &__list {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    &__item {
+        width: calc(100%/ 8 - 5px);
+        background: $color-category;
+        margin: 10px 10px;
+        padding: 20px;
+        font-size: 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        text-align: center;
+    }
+}
+
+.product {
+    &__list {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    &__item {
+        text-align: center;
+        width: calc(100%/ 4 - 10px);
+        margin: 10px 3px;
+        box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    }
+
+    &__percent {
+        background: orange;
+        display: inline-block;
+        border-radius: 5px;
+        padding: 5px 10px;
+        color: #fff;
+        font-size: 18px;
+        font-weight: 500;
+    }
+
+    &__meta {
+        display: flex;
+        justify-content: space-between;
+        width: 200px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 20px;
+    }
+
+    &__price {
+        color: green;
+        font-size: 20px;
+        font-weight: 600;
+    }
+}

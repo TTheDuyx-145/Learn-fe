@@ -1,0 +1,53 @@
+:root{
+    --color-one: #103178;
+    --color-two:#FFC802;
+    --color-text: #566485;
+    --font-text: "Inria Serif", serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-text);
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+.inner-wrap {
+    width: 100%;
+    max-width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (max-width: 1140px){
+    .inner-wrap {
+        max-width: 960px;
+    }
+}
+
+@media (max-width: 992px){
+    .inner-wrap {
+        max-width: 720px;
+    }
+}
+
+@media (max-width: 768px){
+    .inner-wrap {
+        max-width: 540px;
+    }
+}
+
+@media (max-width: 576px){
+    .inner-wrap {
+        max-width: 100%;
+        padding: 10px;
+    }
+}
+
+

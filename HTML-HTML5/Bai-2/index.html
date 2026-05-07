@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="distinctio" content="mmm">
+    <title>Bài 2</title>
+</head>
+
+<body>
+    <!-- <a href="url">...</a>(chèn link) : là thẻ để khi kích vào thẻ đó sẽ chuyển hướng đến trang khác-->
+    <!-- target : xác định nơi mở tà liệu
+                        + _self : mặc địn. mở tab hiện tại
+                        + _blank: mở tại liệu trong tap mới
+              title : bổ xung cho element-->
+    <p>Xem tài liệu: <a href="https://github.com/" target="_blank" title="Đây là link sang trang github.com">Tại đây</a>
+    </p>
+
+    <!-- <img> (chèn ảnh) -->
+    <!-- src(nguồn): chèn đường dẫn ảnh 
+              alt (thay thế) : văn bản thay thế nếu đung dẫn lỗi-->
+    <!-- đuòng dẫn tuyệt đối -->
+    <img src="https://m.yodycdn.com/products/hinhanhdoremon3_m2li5fg7qafrg5o5j7f.jpg" alt="Đây là hình ảnh doraemon">
+
+    <!-- đuòng dẫn tương đói -->
+    <img src="images.jpeg" alt="đây là hình ảnh công nghệ">
+    <!-- nằm ở thư mục khác -->
+    <img src="images/images2.jpeg" alt="">
+    <!-- lấy tư thư mục gốc -->
+    <img src="/HTML-HTML5/Bai-2/images/images2.jpeg" atl="">
+    <!-- nằm ngoài thư mục -->
+    <img src="../images3.jpeg" alt="">
+
+    <!-- kết hợn giữa <a> và <img> -->
+    <a href="https://28tech.com.vn/khoa-hoc">
+        <img src="https://cdn-main.28tech.com.vn/media/core/logo-28tech.svg" atl="ảnh 28tech">
+    </a>
+
+    <!-- <video>
+            <source src="" type = "">
+         </video> (chèn video) -->
+    <!-- thuộc tính:
+                        + width,height : đặt kích thước chiều rộng,cao
+                        + controls: thuộc tính điều khiển
+                        + loop : lặp lại video
+                        + src ; đuòng dẫn video
+                        + type: kiểu video(mp4,ogg,,webm)
+                        + autoplay : tự động phát video
+                        + muted : tắt tiếng-->
+
+    <video width="320" height="240" controls loop autoplay muted>
+        <source src="video.mp4" type="video/mp4">
+    </video>
+
+    <!-- <audio>
+            <source src="" type="">
+        </audio> (chèn audio) -->
+    <!-- thuộc tính:
+                        + controls : điểu khiện bật tắt
+                        + loop: lăp
+                        + src : đường dẫn
+                        + type: kiểu-->
+    <audio controls loop autoplay>
+        <source src="audio.mp3" type="audio/mp3">
+    </audio>
+
+
+    <!-- sử dụng cần nhớ quy tắc đảm bảo mô hình nội dung của HTML:
+                Phần tử cấp độ inline không được chứa phần tử cấp độ block
+                Inline chỉ chứa dữ liệu hoặc các phần tử inline khác.
+                Phần tử block thì được chứa các phần tử block, inline, dữ liệu.
+                Có trường hợp ngoại lệ là thKhiẻ <a> (kiểu inline) nhưng có thể chứa phần tử kiểu block.
+                -->
+
+</body>
+
+</html>

@@ -1,0 +1,52 @@
+.color-red {
+    color: red;
+}
+
+.color-blue {
+    color: blue;
+}
+
+#color-green {
+    color: green;
+}
+
+.bg-color {
+    box-sizing: border-box;
+    background-color: green;
+    height: 100px;
+    width: 200px;
+}
+
+.bg-image {
+    box-sizing: border-box;
+    background-image: url(https://cdn.vjshop.vn/tin-tuc/phan-biet-raw-va-jpeg/phan-biet-raw-va-jpeg-12.jpg);
+    height: 200px;
+    width: 100%;
+    background-attachment: fixed;
+    /* background-repeat: no-repeat; */
+}
+
+.box-model {
+    background-color: green;
+    border: 5px solid #000;
+    padding: 20px;
+    text-align: center;
+    color: #fff;
+}
+
+.box-model-2 {
+    color: #000;
+    background-color: red;
+    background-clip: padding-box;
+    border: 5px dashed #cdcdcd;
+    padding: 20px;
+    text-align: right;
+    margin-top: 10px;
+}
+
+.fonts {
+    font-family: arial, sans-serif;
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: bold;
+}

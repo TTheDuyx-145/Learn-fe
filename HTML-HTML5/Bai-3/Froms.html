@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="https://www.w3schools.com/html/default.asp" target="_blank" method="GET" autocomplete="off">
+        <label for="fullname">Họ tên</label>
+        <input id="fullname" name="ho_va_ten">
+        <input name="ngay_di" type="date">
+        <input name="ngay_ve" type="date">
+
+        <label for="">Màu sắc</label>
+        <select name="color">
+            <option value="yellow">Màu vàng</option>
+            <option selected value="black">Màu đen</option>
+            <option value="pink">Màu hồng</option>
+
+        </select>
+
+        <textarea name="note" rows="4"></textarea>
+
+        <input type="submit" value="Gửi">
+    </form>
+
+    <!-- thuộc tính -->
+    <!-- action: xac định hành động sẽ được thực hiện khi biểu mẫu được gửi. giá trị là một đường dẫn-->
+    <!-- method : chi định giao thức http sẽ được sử dụng-->
+    <!-- get và post -->
+    <!-- GET
+            + nối dữ liệu biểu mẫu vào url theo cặp name và value
+            + không bao h sử dụng GET đẻ gửi dữ liệu bảo mật
+            + độ dài cảu URL bị giới hạn(2048 ký tự)-->
+    <!-- POST
+            + dữ liệu biểu mẫu đã gửi không hiển thị trên url
+            + không giới hạn kích thước-->
+    <!-- autocomplete : nhớ lại cac giá trí trước nhập -->
+    <!-- novalidate : ko cần kiểm tra tính hợp lệ -->
+
+    <!-- input : được hiện thị theo nhiều cách mạc định là text -->
+    <!-- label : xác định nhãn cho một element -->
+    <!-- thuộc tính for của label bằng thuộc tính id của input-->
+
+    <!-- thẻ <select> hiển thị dánh sách thả xuống -
+        để thay đổi lựa chon thêm selected vào option
+        + size : số luọng option hiển thị
+        + multiple : cho phép chọn nhiều giá trị-->
+
+    <!--<textarea> : để nhập dữ liệu cho nhiều dòng 
+                + rows chi đinh số dong dinh hien thi 
+                + cols chi dịnh chiều rộng -->
+    <!-- <button></button> xác định nút có thẻ nhấp-->
+    <form>
+        <!-- <input type="text"> kiểu text-->
+        <!-- <input type="password"> nhap mk -->
+        <!-- <input type="email"> kieu email -->
+        <!-- <input type="number"> chi nhap so -->
+        <!-- <input type="date"> chọn năm thang ngày -->
+        <!-- <input type="time"> chọn h phut giây-->
+        <!-- <input type="datetime-local"> kết hợp cả hai -->
+        <!-- <input type="file"> dung de tai file len -->
+        <!-- <input type="checkbox"> để cho chúng ta chọn nhiều tùy chọn -->
+        <!-- <input type="radio"> chi chọn 1 đáp án -->
+        <!-- <input type="range"> tạo thanh trượt mặc định 0 -> 100, step = 1-->
+        <!-- <input type="color"> kiểu màu sắc -->
+
+        <!-- note thuộc tính của input:
+         value: Thuộc tính value chỉ định giá trị ban đầu cho trường đầu vào.
+
+         readonly Thuộc tính readonly xác định rằng trường đầu vào là chỉ đọc.
+         Giá trị của trường readonly sẽ được gửi khi gửi biểu mẫu.
+
+        disabled Thuộc tính disabled chỉ định rằng một trường đầu vào sẽ bị vô hiệu hóa.
+        Giá trị của trường disabled sẽ không được gửi khi gửi biểu mẫu.
+
+        maxlength:Thuộc tính maxlength chỉ định số lượng ký tự tối đa được phép trong một trường đầu vào.
+
+        min và max: chỉ định các giá trị tối thiểu và tối đa cho một trường đầu vào.
+        
+        multiple: xác định rằng người dùng được phép nhập nhiều hơn một giá trị vào trường đầu vào. Áp dụng cho kiểu email, file.
+
+        placeholder: chỉ định một gợi ý ngắn để mô tả giá trị dự kiến ​​của trường đầu vào.
+
+        required: xác định rằng trường đầu vào phải được điền trước khi gửi biểu mẫu.-->
+
+    </form>
+</body>
+
+</html>

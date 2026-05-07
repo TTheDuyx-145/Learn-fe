@@ -1,0 +1,132 @@
+/* Box Head */
+.box-head {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.box-head .inner-title {
+    font-size: 32px;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 0;
+    color: var(--color-tx-one);
+}
+.box-head .inner-desc {
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+/* End Box Head */
+
+
+
+/* Section One */
+.section-one {
+    background-image: url(../images/hero-bg-abstract.jpg);
+    padding: 80px 0 40px; 
+}
+
+.section-one .inner-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-one .inner-content .inner-browser {
+    width: 60%;
+    text-align: center;
+}
+
+.section-one .inner-browser .inner-title {
+    font-size: 62px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--color-tx-one);
+    margin-bottom: 0;
+}
+
+.section-one .inner-browser .inner-desc {
+    color: var(--color-tx-two);
+    font-size: 22px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.section-one .inner-list {
+    margin-top: 50px;
+}
+
+.section-one .row {
+    justify-content: space-between;
+}
+
+.section-one .inner-list .item {
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    background: #fff;
+    padding: 40px 20px;
+    border-radius: 10px;    
+}
+/* End Section One */
+/* Botton */
+.botton {
+    display: inline-flex;
+    background: var(--color-bg);
+    color: #fff;
+    padding: 12px 52px;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+.botton-one:hover {
+    text-decoration: none;
+    color: #fff;
+    opacity: 0.5;
+}
+/* End Botton */
+
+/* Section Two */
+.Testimonials {
+    padding: 80px 0;
+}
+
+.Testimonials .inner-main {
+    background: #f9f9f9;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+.Testimonials .inner-main::after {
+    content: "";
+    width: 0; 
+    height: 100%; 
+    border-left: 20px solid transparent;
+    border-right: 20px solid transparent;
+    border-top: 20px solid #8a0e0e;
+}
+
+.Testimonials .inner-down {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.Testimonials .inner-down img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.Testimonials .inner-down .inner-down-title {
+    font-size: 24px;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+.Testimonials .inner-down .inner-down-desc {
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 20px;
+}
+/* End Section Two */
+
+

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/KPBgQdpbhBE?si=z4J_esxbe5uX2owk"
+        title="YouTube video player" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <h2><b>Câu 1: Tạo form Đăng ký tài khoản</b></h2>
+    <p><strong>Yêu cầu</strong>: Tạo form <strong>Đăng ký tài khoản</strong> như bên dưới</p>
+    <from action="https://www.w3schools.com/html/default.asp" method="GET">
+        <label for="fullname"> Họ tên:</label>
+        <br>
+        <input id="fullname" name="ho_ten" type="text" placeholder="Ví dụ:levana ">
+        <br>
+        <label for="fullemail">Email:</label>
+        <br>
+        <input id="fullemail" name="email" type="email" placeholder="Ví dụ: levana@gmail.com">
+        <br>
+        <label for="fullpassword">Mật khẩu:</label>
+        <br>
+        <input id="fullpassword" name="password" type="password">
+        <br>
+        <br>
+        <button>Đăng ký</button>
+    </from>
+
+    <h2><b>Câu 2: Tạo form Đăng ký chi tiết</b></h2>
+    <p><strong>Yêu cầu</strong>: Tạo form <strong>Đăng ký chi tiết</strong> như bên dưới.</p>
+    <form action="https://www.w3schools.com/html/default.asp" method="GET">
+        <label for="fullname"> Họ tên:</label>
+        <br>
+        <input id="fullname" name="ho_ten" type="text">
+        <br>
+
+        <label for="fullemail">Email:</label>
+        <br>
+        <input id="fullemail" name="email" type="email">
+        <br>
+
+        <label for="fullpassword">Mật khẩu:</label>
+        <br>
+        <input id="fullpassword" name="password" type="password">
+        <br>
+
+        <label for="accesspassword">Xác nhận mật khẩu:</label>
+        <br>
+        <input id="accesspassword" name="acpassword" type="password">
+        <br>
+        <br>
+
+        <label for="gender">Giới tính:</label>
+        <br>
+        <input id="nam" name="gender" type="radio" value="nam">
+        <label for="nam">Nam</label>
+        <br>
+
+        <input id="nu" name="gender" type="radio" value="nu">
+        <label for="nu">Nữ</label>
+        <br>
+
+        <input id="khac" name="gender" type="radio" value="khac">
+        <label for="khac">Khác</label>
+        <br>
+        <label>Quốc gia:</label>
+        <br>
+        <select name="contry">
+            <option value="vietnam">Việt Nam</option>
+            <option value="thailan">Thái Lan</option>
+            <option value="nhatban">Nhận Bản</option>
+        </select>
+        <br>
+        <br>
+        <button>Đăng ký</button>
+
+    </form>
+
+    <h2>Câu 3: Tạo form Đánh giá sản phẩm</h2>
+    <p><strong>Yêu cầu</strong>: Tạo form <strong>Đánh giá sản phẩm</strong> như bên dưới.</p>
+    <from action="https://www.w3schools.com/html/default.asp" method="POST">
+        <label for="nameproduct">Tên sản phẩm</label>
+        <br>
+        <input id="nameproduct" name="produxt" type="text">
+        <br>
+
+        <label>Đánh giá:</label>
+        <br>
+        <input id="5_sao" type="radio" name="danh_gia" value="5 sao">
+        <label for="5_sao">5 sao</label>
+        <br>
+        <input id="4_sao" type="radio" name="danh_gia" value="4 soa">
+        <label for="4_sao">4 sao</label>
+        <br>
+        <input id="3_sao" type="radio" name="danh_gia" value="3 sao">
+        <label for="3_sao">3 sao</label>
+        <br>
+        <input id="2_sao" type="radio" name="danh_gia" value="2 sao">
+        <label for="2_sao">2 sao</label>
+        <br>
+        <input id="1_sao" type="radio" name="danh_gia" value="1 sao">
+        <label for="1_sao">1 sao</label>
+        <br>
+
+        <label for="comment">Bình luận</label>
+        <br>
+        <textarea id="comment" name="comment" rows="5"></textarea>
+        <br>
+        <br>
+        <button>Gửi đánh giá</button>
+    </from>
+
+    <h2><b>Câu 4: Tạo form Liên hệ</b></h2>
+    <p><strong>Yêu cầu</strong>: Tạo form <strong>Liên hệ</strong> như bên dưới.</p>
+    <form action="https://www.w3schools.com/html/default.asp" method="POST">
+        <label for="fullname"> Họ tên:</label>
+        <br>
+        <input id="fullname" name="ho_ten" type="text">
+        <br>
+        <label for="fullemail">Email:</label>
+        <br>
+        <input id="fullemail" name="email" type="email">
+        <br>
+        <label>Nội dung tin nhắn</label>
+        <br>
+        <textarea name="noi_dung_tin_nhan" rows="5"></textarea>
+        <br>
+        <br>
+        <button>Gửi tin nhắn</button>
+
+    </form>
+
+    <h2>Câu 5: Tạo form Đặt phòng khách sạn</h2>
+    <p><strong>Yêu cầu</strong>: Tạo form <strong>Đặt phòng khách sạn</strong> như bên dưới.</p>
+    <form action="https://www.w3schools.com/html/default.asp" method="POST">
+        <label for="fullname"> Họ tên:</label>
+        <br>
+        <input id="fullname" name="ho_ten" type="text">
+        <br>
+        <label for="fullemail">Email:</label>
+        <br>
+        <input id="fullemail" name="email" type="email">
+        <br>
+        <label for="date_in">Ngày nhận phòng:</label>
+        <br>
+        <input in="date_in" name="date_in" type="date">
+        <br>
+        <label for="date_out">Ngày trả phòng:</label>
+        <br>
+        <input in="date_out" name="date_in" type="date">
+        <br>
+        <label for="loai_phong">Loại phòng</label>
+        <br>
+        <select id="loai_phong" name="loai_phong">
+            <option value="vip">Phòng vip</option>
+            <option selected value="thuong">Phòng thường</option>
+            <option value="gia_dinh">Phòng gia đình</option>
+        </select>
+        <br>
+        <label for="note">Yêu cầu đặc biệt</label>
+        <br>
+        <textarea id="note" name="Yeu_cau_dac_biet" rows="5"></textarea>
+        <br>
+        <br>
+        <button>Đặt phòng</button>
+
+    </form>
+
+    <h2>Câu 6: Tạo form Tìm kiếm</h2>
+    <p><strong>Yêu cầu</strong>: Tạo form <strong>Tìm kiếm </strong>như bên dưới.</p>
+    <form action="https://www.w3schools.com/html/default.asp" method="POST">
+        <input name="look_for" placeholder="Nhập từ khóa">
+        <input type="submit" value="Tìm kiếm">
+    </form>
+</body>
+
+</html>

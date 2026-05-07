@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        table,
+        th,
+        td {
+            border: 1px solid #ddd;
+        }
+
+        th,
+        td {
+            padding: 10px;
+        }
+    </style>
+    <h2>Đăng ký Thành viên</h2>
+    <table>
+        <tbody>
+            <tr>
+                <td>
+                    <label for="fullname">Họ tên:</label>
+                </td>
+                <td>
+                    <input id="fullname" name="fullname" placeholder="Vui lòng nhập Họ tên">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="fullpassword">Mật khẩu:</label>
+                </td>
+                <td>
+                    <input id="fullpassword" name="fullpassword" type="password" placeholder="Vui lòng nhập Mật khẩu">
+                </td>
+            </tr>
+            <tr>
+                <td>Giới tính:</td>
+                <td>
+                    <input id="male" name="genter" value="Nam" type="radio">
+                    <label for="male">Nam</label>
+                    <input id="female" name="genter" value="Nu" type="radio">
+                    <label for="female">Nữ</label>
+                    <input id="khac" name="genter" value="Khac" type="radio">
+                    <label for="khac">Không công bố</label>
+                </td>
+            </tr>
+            <tr>
+                <td>Sở thích:</td>
+                <td>
+                    <input id="xem_phim" name="habit" value="Xem_Phim" type="checkbox">
+                    <label for="xem_phim">Xem phim</label>
+                    <br>
+                    <input id="doc_sach" name="habit" value="Doc_Sach" type="checkbox">
+                    <label for="doc_sach">Dọc sách</label>
+                    <br><input id="nghe_nhac" name="habit" value="Nghe_Nhac" type="checkbox">
+                    <label for="nghe_nhac">Nghe nhạc</label>
+                    <br>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="birtday">Tuổi:</label>
+                </td>
+                <td>
+                    <input id="birtday" name="birtday" value="15">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="keyword">Từ khóa tìm kiếm</label>
+                </td>
+                <td>
+                    <input id="keyword" name="keyword" value="tu khoa">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="introl">Giới thiệu bản thân:</label>
+                </td>
+                <td>
+                    <textarea id="introl" name="introl" aria-valuenow="Xin chào, tôi tên Cường..." rows="10"
+                        cols="80"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="email">Email liên hệ:</label>
+                </td>
+                <td>
+                    <input id="email" name="email" type="email">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="addres_web">Địa trỉ web của bạn:</label>
+                </td>
+                <td>
+                    <input id="addres_web" name="addres_web" type="url">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="sdt"> Số điện thoại</label>
+                </td>
+                <td>
+                    <input id="sdt" name="sdt">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Các loại chọn thời gian:
+                </td>
+                <td>
+                    <h3>Ngày tháng</h3>
+                    <label for="date">Chọn ngày:</label>
+                    <input id="date" name="date" type="date">
+                    <br>
+                    <label for="mouth">Chọn tháng:</label>
+                    <input id="mouth" name="mouth" type="month">
+                    <br>
+                    <label for="days">Chọn ngày:</label>
+                    <input id="days" name="days" type="week">
+                    <br>
+                    <h3>Giờ</h3>
+                    <label for="time">Chọn Giờ:</label>
+                    <input id="time" name="time" type="time">
+                    <br>
+                    <label for="date-time">Chọn cả Ngày - Giờ</label>
+                    <input id="date-time" name="date-time" type="datetime-local">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="colors">Màu sắc yêu thích:</label>
+                </td>
+                <td>
+                    <input id="colors" name="colors" type="color">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="addres_country">Bạn đang sống ở TP Tỉnh nào?</label>
+                </td>
+                <td>
+                    <input id="addres_country" name="addres_country">
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>
